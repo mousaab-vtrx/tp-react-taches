@@ -1,9 +1,13 @@
-export default function ListeTaches() {
+import Tache from './Tache.jsx'
+
+export default function ListeTaches({ taches }) {
+  if (!taches.length) return <p className="vide">Aucune tâche à afficher.</p>
+
   return (
     <ul className="liste-taches">
-      <li className="tache terminee"><span className="titre">Installer Vite</span></li>
-      <li className="tache"><span className="titre">Comprendre les composants</span></li>
-      <li className="tache"><span className="titre">Découvrir les props</span></li>
+      {taches.map(tache => (
+        <Tache key={tache.id} {...tache} />
+      ))}
     </ul>
   )
 }
