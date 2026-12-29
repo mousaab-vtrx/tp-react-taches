@@ -1,0 +1,25 @@
+body { margin: 0; background: #f3f5f9; color: #192941; font: 16px/1.5 system-ui, sans-serif; }
+.app { max-width: 640px; margin: 32px auto; padding: 0 14px; }
+h1, p { margin: 0; }
+.entete, .pied { text-align: center; margin: 22px 0; color: #56647b; }
+h1 { color: #2549ac; }
+.carte { background: white; padding: 18px; margin: 14px 0; border-radius: 14px; box-shadow: 0 2px 8px #23375d10; }
+h2 { margin: 0 0 12px; font-size: 18px; }
+.ligne, .formulaire, .tache, .stats { display: flex; align-items: center; gap: 8px; }
+.ligne { flex-wrap: wrap; }
+button, input { font: inherit; }
+button, input[type=text] { padding: 7px 12px; border: 1px solid #d7dfeb; background: white; border-radius: 8px; color: inherit; }
+button { cursor: pointer; font-size: 14px; }
+button:hover { border-color: #3158c8; }
+button:disabled { cursor: default; opacity: .5; }
+.principal, .actif { background: #2549ac; color: white; }
+.danger, .erreur { color: #b42336; }
+.titre, input[type=text] { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.liste-taches { padding: 0; margin-bottom: 0; }
+.tache { padding: 10px 0; border-top: 1px solid #edf0f5; }
+.terminee .titre { text-decoration: line-through; color: #697587; }
+.horloge, .valeur-compteur { font-size: 26px; font-variant-numeric: tabular-nums; margin-bottom: 8px; }
+.stats { justify-content: space-around; text-align: center; }
+.stats strong { display: block; font-size: 22px; }
+.terminees { color: #087451; }
+.vide, .erreur { margin-top: 14px; }
